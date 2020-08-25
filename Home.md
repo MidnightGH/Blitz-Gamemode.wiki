@@ -1,6 +1,6 @@
 <h3 align="center">Welcome to the Blitz Wiki for Arma 3</h3>
 
-<h2>Discord Link: 
+<h2>Discord Link: https://discord.gg/X3SDtsy </h2>
 <h2>What is blitz?</h2>
 Blitz is a fast paced PvP (Player versus Player) gamemode for arma 3, where to survive you have to keep killing other players. Upon killing your first player, you'll become *blitzed* . When you are blitzed you will receive certain buffs like increased speed, reduced recoil, reduced weapon sway or whatever buffs your server admin might be running. In order to keep these buffs, you'll need to kill another player in a certain amount of time (default 30 seconds). If you do not kill another player in that time, you die. Making PvP very fast paced.
 
